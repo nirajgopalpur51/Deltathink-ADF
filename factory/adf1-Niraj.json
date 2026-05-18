@@ -1,0 +1,15 @@
+{
+	"name": "adf1-Niraj",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastasia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a1be970d-8ee5-42ea-97ee-eb10ae3b66f1",
+		"tenantId": "0178f283-b4e8-457c-b255-e0a962559924"
+	}
+}
